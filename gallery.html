@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photos of custom birthday, engagement, wedding and anniversary cakes by RB Amelie's Bakery, Bhubaneswar.">
+    <title>Cake Gallery | RB Amelie's Bakery by Rebika</title>
+    <link rel="icon" href="./images/favicon.jpg">
+    <!-- Google Fonts: Playfair Display (headings), Great Vibes (script), Poppins (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER (same on every page) ===== -->
+    <header class="site-header">
+        <div class="announce-bar">
+            <p>Please order 24 hours in advance &#10022; WhatsApp <a href="https://wa.me/919937916241">99379 16241</a></p>
+        </div>
+        <div class="navbar container">
+            <a href="./index.html" class="brand">
+                <img src="./images/logo.jpg" alt="RB Amelie's Bakery by Rebika logo" width="58" height="58">
+                <span class="brand-name">RB Amelie's Bakery <span>by Rebika</span></span>
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="main-nav" class="main-nav">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./menu.html">Menu</a></li>
+                    <li><a href="./gallery.html" class="active">Gallery</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+                <a href="./contact.html" class="btn btn-small">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== PAGE BANNER ===== -->
+        <section class="page-banner">
+            <div class="container">
+                <span class="script-label">made with love</span>
+                <h1>Cake Gallery</h1>
+                <p>Real cakes, baked and designed by Rebika for real celebrations. Tap any photo to see it bigger.</p>
+            </div>
+        </section>
+
+        <!-- ===== GALLERY GRID (photos open in the lightbox) ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="./images/gallery/butterfly-cake.jpg" alt="Three tier Just Engaged cake with butterflies and purple flowers" width="480" height="640">
+                        <p>Butterfly engagement cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/wedding-cake.jpg" alt="Two tier white and gold wedding cake with rings" width="480" height="640">
+                        <p>White &amp; gold wedding cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/pink-engagement-cake.jpg" alt="Blush pink engagement cake with gold rings" width="480" height="640">
+                        <p>Blush pink engagement cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/anniversary-cake.jpg" alt="Two tier 30th anniversary cake with red roses" width="480" height="640">
+                        <p>30th anniversary cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/fashion-cake.jpg" alt="Pink and black fashion themed birthday cake" width="480" height="640">
+                        <p>Pink &amp; black fashion cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/white-flower-cake.jpg" alt="Minimal white cake with a handmade flower" width="480" height="640">
+                        <p>Minimal flower cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/floral-tier-cake.jpg" alt="Three tier white cake with purple flowers and copper details" width="480" height="640">
+                        <p>Three tier floral cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/gym-cake.jpg" alt="Gym themed birthday cake with fondant weights" width="480" height="640">
+                        <p>Gym lover's cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/blue-engagement-cake.jpg" alt="Blue and rose gold Just Engaged cake" width="480" height="640">
+                        <p>Blue &amp; rose gold engagement cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/pearl-rose-cake.jpg" alt="White two tier cake with pearls, white roses and initials" width="480" height="640">
+                        <p>Pearl &amp; rose cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/pearl-engagement-cake.jpg" alt="Two tier pearl engagement cake with gold initials" width="480" height="640">
+                        <p>Pearl engagement cake</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./images/gallery/floral-sheet-cake.jpg" alt="Long white floral sheet cake for an engagement" width="480" height="640">
+                        <p>Floral sheet cake</p>
+                    </div>
+                </div>
+
+                <div class="center">
+                    <div class="button-row">
+                        <a href="https://www.instagram.com/rbameliesbakery/" class="btn">See 3600+ bakes on Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox: hidden until a photo is clicked (script.js) -->
+        <div id="lightbox" class="lightbox">
+            <button type="button" id="lightbox-close" class="btn btn-light btn-small lightbox-close">Close &#10005;</button>
+            <img id="lightbox-image" src="./images/gallery/butterfly-cake.jpg" alt="Selected cake photo" width="480" height="640">
+            <p id="lightbox-caption">Cake photo</p>
+        </div>
+
+        <!-- ===== CALL TO ACTION ===== -->
+        <section class="section section-blush">
+            <div class="container">
+                <div class="cta-band">
+                    <span class="script-label">fell in love with a design?</span>
+                    <h2>We can make one for you</h2>
+                    <p>Send us a screenshot of any cake you like and tell us your date.</p>
+                    <div class="button-row">
+                        <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20saw%20a%20cake%20in%20your%20gallery%20and%20would%20like%20to%20order%20one." class="btn btn-light">Order on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER (same on every page) ===== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <img src="./images/logo.jpg" alt="RB Amelie's Bakery by Rebika logo" width="96" height="96">
+                <p class="readable">Custom cakes, bento cakes and sweet treats, home baked in Bhubaneswar by Rebika.</p>
+            </div>
+            <div>
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./menu.html">Menu</a></li>
+                    <li><a href="./gallery.html">Gallery</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Visit &amp; contact</h3>
+                <ul>
+                    <li><a href="tel:+919937916241">+91 99379 16241</a></li>
+                    <li><a href="https://wa.me/919937916241">WhatsApp us</a></li>
+                    <li><a href="https://www.instagram.com/rbameliesbakery/">Instagram @rbameliesbakery</a></li>
+                    <li><a href="https://maps.google.com/?q=20.280653,85.7960234">Plot L 196, Baramunda Housing Board Colony, near Radhamadhav Temple, Bhubaneswar 751003</a></li>
+                    <li>Open daily, 9:00 AM to 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom container">&copy; 2026 RB Amelie's Bakery by Rebika &#10022; FSSAI Lic. No. 22021033007592</p>
+    </footer>
+
+    <!-- Sticky WhatsApp button (visible on every page) -->
+    <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20cake." class="whatsapp-float">WhatsApp to order</a>
+
+    <script src="./script.js"></script>
+</body>
+</html>

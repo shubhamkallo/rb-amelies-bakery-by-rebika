@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menu and prices for custom cakes, bento cakes, cupcakes, brownies and treats from RB Amelie's Bakery, Bhubaneswar.">
+    <title>Menu &amp; Prices | RB Amelie's Bakery by Rebika</title>
+    <link rel="icon" href="./images/favicon.jpg">
+    <!-- Google Fonts: Playfair Display (headings), Great Vibes (script), Poppins (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER (same on every page) ===== -->
+    <header class="site-header">
+        <div class="announce-bar">
+            <p>Please order 24 hours in advance &#10022; WhatsApp <a href="https://wa.me/919937916241">99379 16241</a></p>
+        </div>
+        <div class="navbar container">
+            <a href="./index.html" class="brand">
+                <img src="./images/logo.jpg" alt="RB Amelie's Bakery by Rebika logo" width="58" height="58">
+                <span class="brand-name">RB Amelie's Bakery <span>by Rebika</span></span>
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="main-nav" class="main-nav">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./menu.html" class="active">Menu</a></li>
+                    <li><a href="./gallery.html">Gallery</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+                <a href="./contact.html" class="btn btn-small">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== PAGE BANNER ===== -->
+        <section class="page-banner">
+            <div class="container">
+                <span class="script-label">freshly baked to order</span>
+                <h1>Our Menu</h1>
+                <p>Celebration cakes, bento cakes and little treats. Tap a button to filter the menu.</p>
+            </div>
+        </section>
+
+        <!-- ===== MENU WITH FILTER ===== -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Browse by category</h2>
+                </div>
+
+                <p class="note"><strong>Good to know:</strong> every order needs 24 hours notice. Prices shown are starting prices and change with size, flavour and design. Message us for an exact quote.</p>
+
+                <!-- The value of each button tells script.js which cards to show -->
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" value="all">All</button>
+                    <button type="button" class="filter-btn" value="cakes">Celebration Cakes</button>
+                    <button type="button" class="filter-btn" value="bento">Bento Cakes</button>
+                    <button type="button" class="filter-btn" value="cupcakes">Cupcakes</button>
+                    <button type="button" class="filter-btn" value="treats">Treats</button>
+                </div>
+
+                <div class="card-grid">
+
+                    <!-- Celebration cakes -->
+                    <article class="card menu-card cakes">
+                        <img src="./images/menu/custom-cake.jpg" alt="Pink and black fashion themed custom cake" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">CELEBRATION</span>
+                            <h3>Custom Designer Cake</h3>
+                            <p>Your theme, your colours, your message. Fondant or cream finish.</p>
+                            <div class="card-footer">
+                                <p class="price">from &#8377;499</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20Custom%20Designer%20Cake." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card cakes">
+                        <img src="./images/menu/chocolate-cake.jpg" alt="Rich chocolate cake with chocolate swirls" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">CELEBRATION</span>
+                            <h3>Chocolate Overload Cake</h3>
+                            <p>Layers of soft chocolate sponge and rich chocolate cream.</p>
+                            <div class="card-footer">
+                                <p class="price">from &#8377;545</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20Chocolate%20Overload%20Cake." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card cakes">
+                        <img src="./images/menu/wedding-cake.jpg" alt="Two tier white and gold wedding cake with rings" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">TIER CAKE</span>
+                            <h3>Engagement &amp; Wedding Cake</h3>
+                            <p>Two and three tier cakes with pearls, florals and gold toppers.</p>
+                            <div class="card-footer">
+                                <p class="price">on request</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20a%20quote%20for%20an%20Engagement%20or%20Wedding%20Cake." class="btn btn-small">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card cakes">
+                        <img src="./images/menu/anniversary-cake.jpg" alt="Two tier 30th anniversary cake with red roses" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">CELEBRATION</span>
+                            <h3>Anniversary Cake</h3>
+                            <p>Romantic designs with roses and personalised toppers.</p>
+                            <div class="card-footer">
+                                <p class="price">on request</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20an%20Anniversary%20Cake." class="btn btn-small">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card cakes">
+                        <img src="./images/menu/theme-cake.jpg" alt="Gym themed birthday cake" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">THEME</span>
+                            <h3>Theme Birthday Cake</h3>
+                            <p>Gym, fashion, cartoons, sports. If you can imagine it, we can bake it.</p>
+                            <div class="card-footer">
+                                <p class="price">on request</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20Theme%20Birthday%20Cake." class="btn btn-small">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card treats">
+                        <img src="./images/menu/tiramisu.jpg" alt="Tiramisu dusted with cocoa" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">DESSERT</span>
+                            <h3>Tiramisu &amp; Tres Leches</h3>
+                            <p>Creamy, coffee kissed desserts that customers keep coming back for.</p>
+                            <div class="card-footer">
+                                <p class="price">on request</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20Tiramisu%20or%20Tres%20Leches." class="btn btn-small">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Bento cakes -->
+                    <article class="card menu-card bento">
+                        <img src="./images/menu/bento-cake.jpg" alt="Small pink bento cake with flowers" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">200 G</span>
+                            <h3>Heart Bento Cake</h3>
+                            <p>White and red or blue heart design. Perfect for two.</p>
+                            <div class="card-footer">
+                                <p class="price">from &#8377;180</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20Heart%20Bento%20Cake." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card bento">
+                        <img src="./images/menu/drip-cake.jpg" alt="Pink bento cake with a drip finish" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">200 G</span>
+                            <h3>Kitty &amp; Shading Bento</h3>
+                            <p>Purple floral kitty cake or soft red shading design.</p>
+                            <div class="card-footer">
+                                <p class="price">from &#8377;200</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20Kitty%20or%20Shading%20Bento%20Cake." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Cupcakes -->
+                    <article class="card menu-card cupcakes">
+                        <img src="./images/menu/chocolate-cupcakes.jpg" alt="Chocolate cupcake with chocolate cream" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">PACK OF 2</span>
+                            <h3>Chocolate Cupcakes</h3>
+                            <p>Soft and chocolaty, perfect for a quick sweet treat.</p>
+                            <div class="card-footer">
+                                <p class="price">&#8377;100</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20Chocolate%20Cupcakes." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card cupcakes">
+                        <img src="./images/menu/cupcakes.jpg" alt="Cupcake with pink frosting and a cherry" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">PACK OF 2</span>
+                            <h3>Butterscotch Cupcakes</h3>
+                            <p>Sweet, buttery butterscotch cupcakes, sold as a pair.</p>
+                            <div class="card-footer">
+                                <p class="price">&#8377;100</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20Butterscotch%20Cupcakes." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Treats -->
+                    <article class="card menu-card treats">
+                        <img src="./images/menu/brownies.jpg" alt="Stack of fudgy chocolate brownies" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">TREAT</span>
+                            <h3>Brownies</h3>
+                            <p>Fudgy, chocolaty and a customer favourite for gifting.</p>
+                            <div class="card-footer">
+                                <p class="price">on request</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20Brownies." class="btn btn-small">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card treats">
+                        <img src="./images/menu/donuts.jpg" alt="Chocolate donuts with sprinkles" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">TREAT</span>
+                            <h3>White Chocolate Donut</h3>
+                            <p>Soft donut dipped in creamy white chocolate.</p>
+                            <div class="card-footer">
+                                <p class="price">&#8377;60</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20White%20Chocolate%20Donuts." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card treats">
+                        <img src="./images/menu/cheesecake.jpg" alt="Cheesecake topped with a strawberry" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">TREAT</span>
+                            <h3>Chocolate Cheesecake Cup</h3>
+                            <p>Smooth cheesecake layered with chocolate, served in a cup.</p>
+                            <div class="card-footer">
+                                <p class="price">&#8377;100</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20Chocolate%20Cheesecake%20Cups." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card menu-card treats">
+                        <img src="./images/menu/cookies.jpg" alt="Bowl of chocolate chip cookies" width="480" height="480">
+                        <div class="card-body">
+                            <span class="tag">100 G</span>
+                            <h3>Mini Choco Chip Cookies</h3>
+                            <p>Crunchy little cookies loaded with chocolate chips.</p>
+                            <div class="card-footer">
+                                <p class="price">&#8377;130</p>
+                                <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20Mini%20Choco%20Chip%20Cookies." class="btn btn-small">Order</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- ===== BENTO PRICE TABLE (real tabular data) ===== -->
+                <div class="bento-box">
+                    <img src="./images/menu/bento-cake.jpg" alt="Pink bento cake with flowers" width="480" height="480">
+                    <div>
+                        <span class="script-label">little cakes, big smiles</span>
+                        <h3>Bento cake prices by flavour</h3>
+                        <p>Every bento cake weighs 200 grams. Pick a design, then a flavour.</p>
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Flavour</th>
+                                        <th>Heart designs</th>
+                                        <th>Kitty &amp; Shading</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Vanilla</td><td>&#8377;180</td><td>&#8377;200</td></tr>
+                                    <tr><td>Chocolate</td><td>&#8377;200</td><td>&#8377;220</td></tr>
+                                    <tr><td>Pineapple</td><td>&#8377;200</td><td>&#8377;220</td></tr>
+                                    <tr><td>Butterscotch</td><td>&#8377;200</td><td>&#8377;220</td></tr>
+                                    <tr><td>Strawberry</td><td>&#8377;200</td><td>&#8377;200 to &#8377;220</td></tr>
+                                    <tr><td>Choco Mocha</td><td>&#8377;220</td><td>&#8377;230</td></tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr><td colspan="3">Blueberry is available on the Kitty Cake at &#8377;220.</td></tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FLAVOURS ===== -->
+        <section class="section section-blush">
+            <div class="container">
+                <div class="section-title">
+                    <span class="script-label">choose your flavour</span>
+                    <h2>Flavours we bake</h2>
+                </div>
+                <ul class="flavour-list">
+                    <li>Vanilla</li>
+                    <li>Chocolate</li>
+                    <li>Pineapple</li>
+                    <li>Butterscotch</li>
+                    <li>Strawberry</li>
+                    <li>Blueberry</li>
+                    <li>Choco Mocha</li>
+                    <li>Red Velvet</li>
+                    <li>Lotus Biscoff</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== CALL TO ACTION ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="cta-band">
+                    <span class="script-label">have a design in mind?</span>
+                    <h2>Send us your cake idea</h2>
+                    <p>Share a photo, a theme or just a colour. Rebika will design a cake around it.</p>
+                    <div class="button-row">
+                        <a href="./contact.html" class="btn btn-light">Order Today</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER (same on every page) ===== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <img src="./images/logo.jpg" alt="RB Amelie's Bakery by Rebika logo" width="96" height="96">
+                <p class="readable">Custom cakes, bento cakes and sweet treats, home baked in Bhubaneswar by Rebika.</p>
+            </div>
+            <div>
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./menu.html">Menu</a></li>
+                    <li><a href="./gallery.html">Gallery</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Visit &amp; contact</h3>
+                <ul>
+                    <li><a href="tel:+919937916241">+91 99379 16241</a></li>
+                    <li><a href="https://wa.me/919937916241">WhatsApp us</a></li>
+                    <li><a href="https://www.instagram.com/rbameliesbakery/">Instagram @rbameliesbakery</a></li>
+                    <li><a href="https://maps.google.com/?q=20.280653,85.7960234">Plot L 196, Baramunda Housing Board Colony, near Radhamadhav Temple, Bhubaneswar 751003</a></li>
+                    <li>Open daily, 9:00 AM to 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom container">&copy; 2026 RB Amelie's Bakery by Rebika &#10022; FSSAI Lic. No. 22021033007592</p>
+    </footer>
+
+    <!-- Sticky WhatsApp button (visible on every page) -->
+    <a href="https://wa.me/919937916241?text=Hi%20Rebika!%20I%20would%20like%20to%20order%20a%20cake." class="whatsapp-float">WhatsApp to order</a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
